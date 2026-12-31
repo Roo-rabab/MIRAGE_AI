@@ -1,4 +1,4 @@
-# MIRAGE AI — JNIACK
+# MIRAGE AI — AI Prompt Injection Defense Lab
 
 ## Installation Windows (chaque membre)
 1. Installer Python 3.11 ou 3.12 depuis python.org (cocher **Add Python to PATH**).
